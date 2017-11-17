@@ -6,8 +6,8 @@ Tutorials:
 * [MapKit Tutorial: Getting Started](https://www.raywenderlich.com/160517/mapkit-tutorial-getting-started) looks like a good tutorial from raywenderlich.com
 * [MapKit Tutorial: Overlay Views](https://www.raywenderlich.com/166182/mapkit-tutorial-overlay-views) looks like a good tutorial from raywenderlich.com
 
-Center of SF:
-Lat: 37.75144384252926
-Lon: -122.442626953125
+Center of SF:  
+Lat: 37.75144384252926  
+Lon: -122.442626953125  
 
 _Please edit & contribute! :)_
