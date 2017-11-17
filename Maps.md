@@ -4,7 +4,7 @@ Mapping APIs for iOS
 * [MapBox iOS SDK](https://www.mapbox.com/ios-sdk/)
 
 Documentation on Map APIs
-
+* [Location and Maps Programming Guide:Displaying Maps](https://developer.apple.com/library/content/documentation/UserExperience/Conceptual/LocationAwarenessPG/MapKit/MapKit.html#//apple_ref/doc/uid/TP40009497-CH3-SW1)
 * MKMarkerAnnotationView - new iOS 11 feature for adding data points to map, we may want to use! check out this video "[What's New in MapKit](https://developer.apple.com/videos/play/wwdc2017/237/)" from WWDC 2017, starting at **09:22** for an overview.
 
 Tutorials:
