@@ -1,1 +1,1 @@
-Tat: [How to set your Git username and email address](https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration)
+Tat: [How to set your local Git username and email address](https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration)
