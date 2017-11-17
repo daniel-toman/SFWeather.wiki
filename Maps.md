@@ -12,7 +12,7 @@ Tutorials:
 * [MapKit Tutorial: Overlay Views](https://www.raywenderlich.com/166182/mapkit-tutorial-overlay-views) looks like a good tutorial from raywenderlich.com
 
 Center of SF:  
-Lat: 37.751851026046666
-Lon: -122.43558883666992
+Lat: 37.751851026046666  
+Lon: -122.43558883666992  
 
 _Please edit & contribute! :)_
