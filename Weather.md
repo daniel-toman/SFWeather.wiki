@@ -10,4 +10,6 @@ Options:
 * [OpenWeatherMap](http://openweathermap.org/api) - generous limits on free tier
 * [Weather Underground](https://www.wunderground.com/weather/api?MR=1) - limited free tier (can one request = all neighborhoods?)
 
+[Climacons](http://adamwhitcroft.com/climacons/) - free weather icon illustrations
+
 _Please edit & contribute! :)_
