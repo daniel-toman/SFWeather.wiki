@@ -24,6 +24,6 @@ Properties:
 * NeighborhoodCoords (struct)
     * [locations] (array of Locations)
         * Location (struct):
-            * Name (string)
-
+            * name (string)
+            * coord (CLLocationCoordinate2D)
  
