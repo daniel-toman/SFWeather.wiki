@@ -1,19 +1,19 @@
 View Controllers:
-* MapViewController
-* ListViewController
+* **MapViewController**
+* **ListViewController**
 
 # MapViewController
 Properties:
-* regionRadius (CLLocationDistance) - _can this scale for different screen sizes?_
-* initialLocation (CLLocation)
-* locations (object)
+* **regionRadius** (CLLocationDistance) - _can this scale for different screen sizes?_
+* **initialLocation** (CLLocation)
+* **locations** (object)
 
 Methods:
-* centerMapOnLocation
+* **centerMapOnLocation**
 
 # ListViewController
 Properties:
-* locations (object)
+* **locations** (object)
 
 Methods:
 * ?
@@ -21,9 +21,9 @@ Methods:
 
 # AppDelegate
 Properties:
-* NeighborhoodCoords (struct)
-    * [locations] (array of Locations)
-        * Location (struct):
-            * name (string)
-            * coord (CLLocationCoordinate2D)
+* **NeighborhoodCoords** (struct)
+    * [**locations**] (array of Locations)
+        * **Location** (struct):
+            * **name** (string)
+            * **coord** (CLLocationCoordinate2D)
  
