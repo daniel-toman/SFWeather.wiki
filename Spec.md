@@ -22,6 +22,6 @@ Methods:
 # AppDelegate
 Properties:
 * NeighborhoodCoords (struct)
-* * locations (Location struct)
-* * * ?
+** locations (array of Locations)
+*** ?
  
